@@ -140,4 +140,4 @@ This project demonstrates practical understanding of:
 
 ---
 
-⭐ If you're a recruiter or hiring manager, this project reflects hands-on capability in **entry-level GRC analysis and risk-based decision making**.
+ If you're a recruiter or hiring manager, this project reflects hands-on capability in **entry-level GRC analysis and risk-based decision making**.
